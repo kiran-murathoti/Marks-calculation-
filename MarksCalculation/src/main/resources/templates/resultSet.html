@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Result</title>
+
+<style>
+    body {
+        background: linear-gradient(to right, #8360c3, #2ebf91);
+        font-family: Arial, sans-serif;
+    }
+
+    .result-box {
+        width: 350px;
+        margin-top: 120px;
+        background-color: white;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.3);
+        text-align: center;
+    }
+
+    h1 {
+        color: #333;
+        margin-bottom: 20px;
+    }
+
+    .value {
+        font-size: 40px;
+        font-weight: bold;
+        color: #2ebf91;
+        margin: 20px 0;
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 20px;
+        background-color: #8360c3;
+        color: white;
+        text-decoration: none;
+        border-radius: 6px;
+        font-weight: bold;
+    }
+
+    .btn:hover {
+        background-color: #5a3fa0;
+    }
+</style>
+
+</head>
+<body>
+
+<center>
+    <div class="result-box">
+        <h1>Your Result</h1>
+
+        <div class="value">
+            <span th:text="${msg}"></span>
+        </div>
+
+        <a href="/" class="btn">Go Back</a>
+    </div>
+</center>
+
+</body>
+</html>
